@@ -1,45 +1,53 @@
 # Hi, I'm Steve Wang
 
-USC M.S. Business Analytics student focused on **Risk Analytics, Quantitative Research, and Data/ML Engineering**.
+**Quantitative Modeling · Statistical Learning · Risk Analytics**
 
-I build data and modeling pipelines that turn messy financial or business data into clearer, risk-aware decisions.
+- M.S. Business Analytics — University of Southern California
+- B.A. Economics & Mathematics — New York University
 
----
+I develop statistical and machine learning models for financial forecasting, risk assessment, and data-driven decision-making, with an emphasis on rigorous model validation and reproducible research.
 
-## Focus
+## Selected Projects
 
-- Quant equity research, factor timing, and backtesting
-- Risk-aware portfolio construction and Black-Litterman-style views
-- Research data engineering with WRDS, CRSP, Compustat, and DuckDB
-- Applied ML for prediction, validation, and model diagnostics
+### [Bank Account Fraud Detection](https://github.com/dtstevee/bank-account-fraud-detection) *(Group Project)*
 
----
+A cost-sensitive fraud detection study comparing MLP, LightGBM, and Logistic Regression on one million synthetic bank account applications through chronological validation and out-of-time business loss evaluation.
 
-## Projects
+**My contribution:** Model evaluation, threshold optimization, and business loss analysis.
+
+**Tech:** Python, PyTorch, LightGBM, Scikit-learn
 
 ### Cross-Sectional Multi-Factor Equity Strategy *(Private)*
 
-A quantitative equity research pipeline connecting financial data ingestion, factor panel construction, ML-based timing signals, risk/uncertainty estimation, and portfolio backtesting.
+A modular quantitative research pipeline for financial data processing, characteristic and factor construction, portfolio allocation, transaction cost modeling, and strategy backtesting.
 
-```text
-Financial data → factor panels → ML signals → risk estimation → allocation/backtesting
-```
+**Tech:** Python, SQL, DuckDB, WRDS, CRSP, Compustat
 
-**Tech:** Python, Pandas, NumPy, Scikit-learn, SciPy, DuckDB, WRDS, CRSP, Compustat
+### Multimodal Volatility Forecasting *(Private · In Progress)*
+
+An independent research project exploring multimodal representation learning for volatility forecasting by integrating financial text and structured financial data within a reusable experimental framework.
+
+**Tech:** Python, Jupyter, WRDS
+
+### [Multi-Intent Retrieval-Augmented Generation](https://github.com/dtstevee/ikea-multi-intent-rag) *(Group Project)*
+
+An LLM-based customer support research project combining structured intent extraction, evidence retrieval, and grounded response generation, with comparative evaluation of factual correctness and intent coverage.
+
+**Tech:** Python, PyTorch, Hugging Face Transformers, Qwen
 
 ### [Personal Finance Analytics System](https://github.com/dtstevee/personal-finance-analytics)
 
-A Streamlit-based analytics app for multi-source credit-card transactions, with ingestion, normalization, deduplication, persistent history, and spending reports.
+A modular application for multi-source transaction ingestion, normalization, deduplication, persistent storage, and financial reporting.
 
-**Tech:** Python, Pandas, Streamlit, Scikit-learn
+**Tech:** Python, Pandas, Streamlit
 
----
+## Technical Skills
 
-## Toolkit
-
-Python · SQL · Pandas · NumPy · Scikit-learn · SciPy · DuckDB · Streamlit · Jupyter · Git
-
----
+- **Programming:** Python, SQL
+- **Scientific Computing:** NumPy, Pandas, SciPy
+- **Machine Learning & Deep Learning:** Scikit-learn, LightGBM, PyTorch, Hugging Face Transformers
+- **Financial Research:** WRDS, CRSP, Compustat
+- **Research Infrastructure:** DuckDB, Jupyter, Linux, Git
 
 ## Contact
 
