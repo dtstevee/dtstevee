@@ -9,11 +9,9 @@ I develop statistical and machine learning models for financial forecasting, ris
 
 ## Selected Projects
 
-### [Bank Account Fraud Detection](https://github.com/dtstevee/bank-account-fraud-detection) *(Group Project)*
+### [Bank Account Fraud Detection](https://github.com/dtstevee/bank-account-fraud-detection)
 
 A cost-sensitive fraud detection study comparing MLP, LightGBM, and Logistic Regression on one million synthetic bank account applications through chronological validation and out-of-time business loss evaluation.
-
-**My contribution:** Model evaluation, threshold optimization, and business loss analysis.
 
 **Tech:** Python, PyTorch, LightGBM, Scikit-learn
 
@@ -29,7 +27,7 @@ An independent research project exploring multimodal representation learning for
 
 **Tech:** Python, Jupyter, WRDS
 
-### [Multi-Intent Retrieval-Augmented Generation](https://github.com/dtstevee/ikea-multi-intent-rag) *(Group Project)*
+### [Multi-Intent Retrieval-Augmented Generation](https://github.com/dtstevee/ikea-multi-intent-rag)
 
 An LLM-based customer support research project combining structured intent extraction, evidence retrieval, and grounded response generation, with comparative evaluation of factual correctness and intent coverage.
 
